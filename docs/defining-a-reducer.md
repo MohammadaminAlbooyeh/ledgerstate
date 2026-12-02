@@ -4,8 +4,7 @@ A reducer is the whole state machine: it maps the current state and an incoming
 event to the next state, and refuses events that are illegal right now.
 
 ```python
-def reduce(state: OrderState, event: Event) -> OrderState:
-    ...
+def reduce(state: OrderState, event: Event) -> OrderState: ...
 ```
 
 ## Events
@@ -91,9 +90,9 @@ registry:
 ```python
 from ledgerstate import reducer
 
+
 @reducer("order.Created")
-def created(state, event):
-    ...
+def created(state, event): ...
 ```
 
 Prefer an explicit `ReducerRegistry` per bounded context (or per test) so event

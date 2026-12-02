@@ -44,7 +44,7 @@ optimistic concurrency works:
 
 ```python
 # Ledger.apply, simplified
-new_state = registry.apply(self.current_state, event)     # validate first
+new_state = registry.apply(self.current_state, event)  # validate first
 records = store.append(self.aggregate_id, [event], expected_version=self.version)
 ```
 

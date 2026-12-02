@@ -43,6 +43,6 @@ ledger = Ledger(store, "order-1", registry=registry, snapshot_policy=SnapshotPol
 ledger.apply(Created(item="book"))
 ledger.apply(Activated())
 
-print(ledger.current_state)   # derived, never stored as a mutable field
-print(ledger.history())       # the events that produced it
+print(ledger.current_state)  # derived, never stored as a mutable field
+print(ledger.history())  # the events that produced it
 ```

@@ -14,7 +14,7 @@ and folds every event, which makes it an independent check:
 
 ```python
 reopened = Ledger(store, aggregate_id, registry=registry)  # uses snapshot + tail
-assert reopened.current_state == ledger.replay()            # fold from zero
+assert reopened.current_state == ledger.replay()  # fold from zero
 ```
 
 `tests/test_snapshots.py` asserts this, and the property tests in
